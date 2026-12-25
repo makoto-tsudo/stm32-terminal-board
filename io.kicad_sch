@@ -4830,7 +4830,7 @@
 (justify right)
 ) (uuid "b5f4fa90-74eb-46c4-be38-aeef28a65f63"))
 (no_connect (at 68.58 353.06) (uuid "adb6b9de-9694-46f3-b6a5-faa04457ae7e"))
-(symbol (lib_id "provisional:TPD4E1B06DCK") (at 111.76 353.06 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp yes) (uuid "63b3e18c-8fba-49ac-9789-5f1cad14d1f9")
+(symbol (lib_id "provisional:TPD4E1B06DCK") (at 111.76 353.06 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files no) (dnp yes) (uuid "63b3e18c-8fba-49ac-9789-5f1cad14d1f9")
 (property "Reference" "D10" (at 111.76 340.36 0) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -4909,7 +4909,7 @@
 (justify right)
 ) (uuid "4910d811-a482-43ca-abdb-0c474f8d5632"))
 (no_connect (at 121.92 353.06) (uuid "0dca0630-7c32-4f68-9802-99b27cfdc18c"))
-(symbol (lib_id "provisional:TPD4E1B06DCK") (at 165.1 353.06 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp yes) (uuid "c421236b-750b-491d-8712-eb1cec594483")
+(symbol (lib_id "provisional:TPD4E1B06DCK") (at 165.1 353.06 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files no) (dnp yes) (uuid "c421236b-750b-491d-8712-eb1cec594483")
 (property "Reference" "D11" (at 165.1 340.36 0) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -4994,7 +4994,7 @@
 )
 (justify left bottom)
 ) (uuid "ccee0157-9bf5-479c-84c0-1ab25e94b4e2"))
-(symbol (lib_id "Connector_Generic:Conn_02x05_Odd_Even") (at 55.88 83.82 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp yes) (uuid "405c74a7-e035-4465-a4dd-139513053bfc")
+(symbol (lib_id "Connector_Generic:Conn_02x05_Odd_Even") (at 55.88 83.82 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files no) (dnp yes) (uuid "405c74a7-e035-4465-a4dd-139513053bfc")
 (property "Reference" "J2" (at 57.15 72.39 0) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -5144,6 +5144,16 @@
 (size 1.27 1.27)
 )
 ))
+(property "Manufacturer" "UNI-ROYAL" (at 91.44 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF1002T5E" (at 91.44 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
 (property "LCSC" "C25804" (at 91.44 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -5190,6 +5200,16 @@
 )
 ))
 (property "Description" "Resistor" (at 109.22 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "Manufacturer" "UNI-ROYAL" (at 109.22 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF1002T5E" (at 109.22 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
@@ -5244,6 +5264,16 @@
 (size 1.27 1.27)
 )
 ))
+(property "Manufacturer" "UNI-ROYAL" (at 127 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF330JT5E" (at 127 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
 (property "LCSC" "C23140" (at 127 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -5290,6 +5320,16 @@
 )
 ))
 (property "Description" "Resistor" (at 144.78 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "Manufacturer" "UNI-ROYAL" (at 144.78 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF330JT5E" (at 144.78 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
@@ -5344,6 +5384,16 @@
 (size 1.27 1.27)
 )
 ))
+(property "Manufacturer" "UNI-ROYAL" (at 162.56 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF0000T5E" (at 162.56 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
 (property "LCSC" "C21189" (at 162.56 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -5366,7 +5416,7 @@
 )
 (justify right bottom)
 ) (uuid "0f7b9d3a-288a-4bb9-9222-2a57f8ee55e5"))
-(symbol (lib_id "Device:R") (at 180.34 83.82 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp yes) (uuid "06929145-243c-4895-8a63-4485b8c42330")
+(symbol (lib_id "Device:R") (at 180.34 83.82 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files no) (dnp yes) (uuid "06929145-243c-4895-8a63-4485b8c42330")
 (property "Reference" "R25" (at 184.15 82.55 0) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -5417,7 +5467,7 @@
 )
 (justify left bottom)
 ) (uuid "1b8b7f66-1a57-410b-a8c0-52b1a4f34467"))
-(symbol (lib_id "Connector_Generic:Conn_01x05") (at 220.98 83.82 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp yes) (uuid "133720df-e62c-4850-b6be-26157e6de379")
+(symbol (lib_id "Connector_Generic:Conn_01x05") (at 220.98 83.82 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files no) (dnp yes) (uuid "133720df-e62c-4850-b6be-26157e6de379")
 (property "Reference" "J3" (at 222.25 72.39 0) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -5522,6 +5572,16 @@
 (size 1.27 1.27)
 )
 ))
+(property "Manufacturer" "UNI-ROYAL" (at 243.84 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF1000T5E" (at 243.84 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
 (property "LCSC" "C22775" (at 243.84 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -5568,6 +5628,16 @@
 )
 ))
 (property "Description" "Resistor" (at 261.62 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "Manufacturer" "UNI-ROYAL" (at 261.62 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF1000T5E" (at 261.62 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
@@ -5622,6 +5692,16 @@
 (size 1.27 1.27)
 )
 ))
+(property "Manufacturer" "UNI-ROYAL" (at 279.4 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF1000T5E" (at 279.4 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
 (property "LCSC" "C22775" (at 279.4 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -5672,6 +5752,16 @@
 (size 1.27 1.27)
 )
 ))
+(property "Manufacturer" "UNI-ROYAL" (at 297.18 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF1000T5E" (at 297.18 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
 (property "LCSC" "C22775" (at 297.18 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -5701,7 +5791,7 @@
 )
 (justify left)
 ))
-(property "Value" "10k (仮)" (at 318.77 85.09 0) (show_name no) (do_not_autoplace no) (effects
+(property "Value" "10k" (at 318.77 85.09 0) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
@@ -5718,6 +5808,16 @@
 )
 ))
 (property "Description" "Resistor" (at 314.96 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "Manufacturer" "UNI-ROYAL" (at 314.96 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF1002T5E" (at 314.96 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
@@ -5772,6 +5872,16 @@
 (size 1.27 1.27)
 )
 ))
+(property "Manufacturer" "UNI-ROYAL" (at 332.74 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF1003T5E" (at 332.74 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
 (property "LCSC" "C25803" (at 332.74 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -5800,7 +5910,7 @@
 )
 (justify left bottom)
 ) (uuid "de64331a-5041-47d6-98c4-f80a5cf9591a"))
-(symbol (lib_id "Connector_Generic:Conn_02x04_Odd_Even") (at 391.16 83.82 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp yes) (uuid "8c8f44ca-ef14-4967-9025-dd4e7100c529")
+(symbol (lib_id "Connector_Generic:Conn_02x04_Odd_Even") (at 391.16 83.82 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files no) (dnp yes) (uuid "8c8f44ca-ef14-4967-9025-dd4e7100c529")
 (property "Reference" "J7" (at 392.43 72.39 0) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -5929,6 +6039,16 @@
 (size 1.27 1.27)
 )
 ))
+(property "Manufacturer" "UNI-ROYAL" (at 429.26 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF4701T5E" (at 429.26 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
 (property "LCSC" "C23162" (at 429.26 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -5975,6 +6095,16 @@
 )
 ))
 (property "Description" "Resistor" (at 447.04 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "Manufacturer" "UNI-ROYAL" (at 447.04 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF4701T5E" (at 447.04 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
@@ -6029,6 +6159,16 @@
 (size 1.27 1.27)
 )
 ))
+(property "Manufacturer" "UNI-ROYAL" (at 464.82 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF1000T5E" (at 464.82 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
 (property "LCSC" "C22775" (at 464.82 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -6075,6 +6215,16 @@
 )
 ))
 (property "Description" "Resistor" (at 482.6 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "Manufacturer" "UNI-ROYAL" (at 482.6 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF1000T5E" (at 482.6 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
@@ -6129,6 +6279,16 @@
 (size 1.27 1.27)
 )
 ))
+(property "Manufacturer" "UNI-ROYAL" (at 500.38 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF1000T5E" (at 500.38 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
 (property "LCSC" "C22775" (at 500.38 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -6175,6 +6335,16 @@
 )
 ))
 (property "Description" "Resistor" (at 518.16 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "Manufacturer" "UNI-ROYAL" (at 518.16 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF1000T5E" (at 518.16 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
@@ -6239,7 +6409,7 @@
 (size 1.27 1.27)
 )
 ))
-(property "MPN" "1206L035/16" (at 535.94 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(property "MPN" "1206L035/16YR" (at 535.94 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
@@ -6261,13 +6431,13 @@
 )
 (justify right bottom)
 ) (uuid "df3eae40-90e2-4a09-ab21-22300f0851f2"))
-(text "I2S 用コネクタ(仕様書 6.8)。横向き 2x6、2.0 mm ピッチ、未実装。\nR38-R41 は U1 の近くに置く。C32 の値は仮。" (exclude_from_sim no) (at 27.94 121.92 0) (effects
+(text "I2S 用コネクタ(仕様書 6.8)。横向き 2x6、2.0 mm ピッチ、未実装。\nR38-R41 は U1 の近くに置く。C32 は試作で調整(音声基板をつないで雑音を見る)。" (exclude_from_sim no) (at 27.94 121.92 0) (effects
 (font
 (size 1.8 1.8)
 )
 (justify left bottom)
 ) (uuid "3bf87305-cd93-4181-b05f-255ca0396732"))
-(symbol (lib_id "Connector_Generic:Conn_02x06_Odd_Even") (at 55.88 154.94 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp yes) (uuid "043267c7-6249-4266-ad60-98ef3f9366ac")
+(symbol (lib_id "Connector_Generic:Conn_02x06_Odd_Even") (at 55.88 154.94 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files no) (dnp yes) (uuid "043267c7-6249-4266-ad60-98ef3f9366ac")
 (property "Reference" "J4" (at 57.15 143.51 0) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -6433,6 +6603,16 @@
 (size 1.27 1.27)
 )
 ))
+(property "Manufacturer" "UNI-ROYAL" (at 86.36 154.94 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF330JT5E" (at 86.36 154.94 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
 (property "LCSC" "C23140" (at 86.36 154.94 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -6479,6 +6659,16 @@
 )
 ))
 (property "Description" "Resistor" (at 104.14 154.94 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "Manufacturer" "UNI-ROYAL" (at 104.14 154.94 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF330JT5E" (at 104.14 154.94 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
@@ -6533,6 +6723,16 @@
 (size 1.27 1.27)
 )
 ))
+(property "Manufacturer" "UNI-ROYAL" (at 121.92 154.94 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF330JT5E" (at 121.92 154.94 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
 (property "LCSC" "C23140" (at 121.92 154.94 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -6583,6 +6783,16 @@
 (size 1.27 1.27)
 )
 ))
+(property "Manufacturer" "UNI-ROYAL" (at 139.7 154.94 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF330JT5E" (at 139.7 154.94 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
 (property "LCSC" "C23140" (at 139.7 154.94 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -6629,6 +6839,16 @@
 )
 ))
 (property "Description" "Resistor" (at 157.48 154.94 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "Manufacturer" "UNI-ROYAL" (at 157.48 154.94 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF1003T5E" (at 157.48 154.94 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
@@ -6722,7 +6942,7 @@
 )
 (justify left)
 ))
-(property "Value" "10 µF (仮)" (at 196.85 156.21 0) (show_name no) (do_not_autoplace no) (effects
+(property "Value" "10 µF" (at 196.85 156.21 0) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
@@ -6739,6 +6959,21 @@
 )
 ))
 (property "Description" "Unpolarized capacitor" (at 193.04 154.94 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "Manufacturer" "Samsung Electro-Mechanics" (at 193.04 154.94 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "CL21A106KAYNNNE" (at 193.04 154.94 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "Note" "試作で調整(I2S 用電源の雑音)" (at 193.04 154.94 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
@@ -6789,6 +7024,16 @@
 )
 ))
 (property "Description" "Unpolarized capacitor" (at 210.82 154.94 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "Manufacturer" "YAGEO" (at 210.82 154.94 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "CC0603KRX7R9BB104" (at 210.82 154.94 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
@@ -6979,6 +7224,16 @@
 (size 1.27 1.27)
 )
 ))
+(property "Manufacturer" "UNI-ROYAL" (at 312.42 154.94 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF1002T5E" (at 312.42 154.94 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
 (property "LCSC" "C25804" (at 312.42 154.94 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -7077,7 +7332,7 @@
 )
 (justify left bottom)
 ) (uuid "4a6f8f42-39fe-46e7-a2bb-167a3f6b9500"))
-(symbol (lib_id "Connector_Generic:Conn_01x02") (at 386.08 154.94 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp yes) (uuid "20107057-c031-4988-9756-b28e3d2cb04c")
+(symbol (lib_id "Connector_Generic:Conn_01x02") (at 386.08 154.94 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files no) (dnp yes) (uuid "20107057-c031-4988-9756-b28e3d2cb04c")
 (property "Reference" "J6" (at 387.35 146.05 0) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -7144,6 +7399,16 @@
 )
 ))
 (property "Description" "Resistor" (at 406.4 154.94 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "Manufacturer" "UNI-ROYAL" (at 406.4 154.94 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF330JT5E" (at 406.4 154.94 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
@@ -7241,7 +7506,7 @@
 )
 (justify left)
 ))
-(property "Value" "10k (仮)" (at 496.57 156.21 0) (show_name no) (do_not_autoplace no) (effects
+(property "Value" "10k" (at 496.57 156.21 0) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
@@ -7258,6 +7523,16 @@
 )
 ))
 (property "Description" "Resistor" (at 492.76 154.94 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "Manufacturer" "UNI-ROYAL" (at 492.76 154.94 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF1002T5E" (at 492.76 154.94 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
@@ -7284,7 +7559,7 @@
 )
 (justify right)
 ) (uuid "97c159e5-4035-4e71-b1b5-9ae13fa3d6c8"))
-(text "LED(仕様書 6.10)。High で点灯。基板の端に置く。\n横向きに光る型。抵抗は仮の値。D2 はデータシート未確認。" (exclude_from_sim no) (at 27.94 193.04 0) (effects
+(text "LED(仕様書 6.10)。High で点灯。基板の端に置く。\n横向きに光る型。R46〜R48 は約 1〜4 mA。R47、R48 は試作で明るさを見て調整。" (exclude_from_sim no) (at 27.94 193.04 0) (effects
 (font
 (size 1.8 1.8)
 )
@@ -7376,6 +7651,16 @@
 (size 1.27 1.27)
 )
 ))
+(property "Manufacturer" "UNI-ROYAL" (at 73.66 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF3300T5E" (at 73.66 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
 (property "LCSC" "C23138" (at 73.66 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -7463,7 +7748,7 @@
 )
 (justify left)
 ))
-(property "Value" "1k (仮)" (at 95.25 227.33 0) (show_name no) (do_not_autoplace no) (effects
+(property "Value" "1k" (at 95.25 227.33 0) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
@@ -7480,6 +7765,21 @@
 )
 ))
 (property "Description" "Resistor" (at 91.44 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "Manufacturer" "UNI-ROYAL" (at 91.44 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF1001T5E" (at 91.44 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "Note" "試作で調整(LED の明るさ)" (at 91.44 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
@@ -7571,7 +7871,7 @@
 )
 (justify left)
 ))
-(property "Value" "1k (仮)" (at 113.03 227.33 0) (show_name no) (do_not_autoplace no) (effects
+(property "Value" "1k" (at 113.03 227.33 0) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
@@ -7588,6 +7888,21 @@
 )
 ))
 (property "Description" "Resistor" (at 109.22 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "Manufacturer" "UNI-ROYAL" (at 109.22 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF1001T5E" (at 109.22 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "Note" "試作で調整(LED の明るさ)" (at 109.22 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
@@ -7620,7 +7935,7 @@
 )
 (justify left bottom)
 ) (uuid "15be4c5d-de2a-48b7-9464-93acceb03231"))
-(symbol (lib_id "Switch:SW_DIP_x04") (at 154.94 226.06 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp yes) (uuid "57a564b3-ec83-4d5d-9231-fcfbbfb23572")
+(symbol (lib_id "Switch:SW_DIP_x04") (at 154.94 226.06 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files no) (dnp yes) (uuid "57a564b3-ec83-4d5d-9231-fcfbbfb23572")
 (property "Reference" "SW3" (at 154.94 213.36 0) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -7727,7 +8042,7 @@
 )
 (justify left bottom)
 ) (uuid "b464ff0a-02a2-48aa-9bdd-907768b10796"))
-(symbol (lib_id "Connector:Micro_SD_Card_Det2") (at 228.6 226.06 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp yes) (uuid "0ecbfe6d-3400-4f30-bbc5-034ef61d3577")
+(symbol (lib_id "Connector:Micro_SD_Card_Det2") (at 228.6 226.06 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files no) (dnp yes) (uuid "0ecbfe6d-3400-4f30-bbc5-034ef61d3577")
 (property "Reference" "J9" (at 228.6 205.74 0) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -7880,6 +8195,16 @@
 (size 1.27 1.27)
 )
 ))
+(property "Manufacturer" "UNI-ROYAL" (at 274.32 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF330JT5E" (at 274.32 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
 (property "LCSC" "C23140" (at 274.32 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -7926,6 +8251,16 @@
 )
 ))
 (property "Description" "Resistor" (at 292.1 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "Manufacturer" "UNI-ROYAL" (at 292.1 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF330JT5E" (at 292.1 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
@@ -7980,6 +8315,16 @@
 (size 1.27 1.27)
 )
 ))
+(property "Manufacturer" "UNI-ROYAL" (at 309.88 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF330JT5E" (at 309.88 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
 (property "LCSC" "C23140" (at 309.88 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -8026,6 +8371,16 @@
 )
 ))
 (property "Description" "Resistor" (at 327.66 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "Manufacturer" "UNI-ROYAL" (at 327.66 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF330JT5E" (at 327.66 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
@@ -8080,6 +8435,16 @@
 (size 1.27 1.27)
 )
 ))
+(property "Manufacturer" "UNI-ROYAL" (at 345.44 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF330JT5E" (at 345.44 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
 (property "LCSC" "C23140" (at 345.44 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -8126,6 +8491,16 @@
 )
 ))
 (property "Description" "Resistor" (at 363.22 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "Manufacturer" "UNI-ROYAL" (at 363.22 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF330JT5E" (at 363.22 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
@@ -8180,6 +8555,16 @@
 (size 1.27 1.27)
 )
 ))
+(property "Manufacturer" "UNI-ROYAL" (at 381 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF4702T5E" (at 381 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
 (property "LCSC" "C25819" (at 381 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -8226,6 +8611,16 @@
 )
 ))
 (property "Description" "Resistor" (at 398.78 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "Manufacturer" "UNI-ROYAL" (at 398.78 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF4702T5E" (at 398.78 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
@@ -8280,6 +8675,16 @@
 (size 1.27 1.27)
 )
 ))
+(property "Manufacturer" "UNI-ROYAL" (at 416.56 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF4702T5E" (at 416.56 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
 (property "LCSC" "C25819" (at 416.56 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -8326,6 +8731,16 @@
 )
 ))
 (property "Description" "Resistor" (at 434.34 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "Manufacturer" "UNI-ROYAL" (at 434.34 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF4702T5E" (at 434.34 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
@@ -8380,6 +8795,16 @@
 (size 1.27 1.27)
 )
 ))
+(property "Manufacturer" "UNI-ROYAL" (at 452.12 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF4702T5E" (at 452.12 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
 (property "LCSC" "C25819" (at 452.12 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -8426,6 +8851,16 @@
 )
 ))
 (property "Description" "Resistor" (at 469.9 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "Manufacturer" "UNI-ROYAL" (at 469.9 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF4702T5E" (at 469.9 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
@@ -8480,6 +8915,16 @@
 (size 1.27 1.27)
 )
 ))
+(property "Manufacturer" "YAGEO" (at 487.68 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "CC0603KRX7R9BB104" (at 487.68 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
 (property "LCSC" "C14663" (at 487.68 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -8530,6 +8975,16 @@
 (size 1.27 1.27)
 )
 ))
+(property "Manufacturer" "Samsung Electro-Mechanics" (at 505.46 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "CL10A106KP8NNNC" (at 505.46 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
 (property "LCSC" "C19702" (at 505.46 226.06 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -8558,7 +9013,7 @@
 )
 (justify left bottom)
 ) (uuid "33fa8bb5-2ea3-41da-b896-b4857637d021"))
-(symbol (lib_id "Connector_Generic:Conn_02x10_Odd_Even") (at 55.88 297.18 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp yes) (uuid "c2ff46d6-4458-40fb-a44a-9cfc5c9532d5")
+(symbol (lib_id "Connector_Generic:Conn_02x10_Odd_Even") (at 55.88 297.18 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files no) (dnp yes) (uuid "c2ff46d6-4458-40fb-a44a-9cfc5c9532d5")
 (property "Reference" "J8" (at 57.15 279.4 0) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -8783,6 +9238,16 @@
 (size 1.27 1.27)
 )
 ))
+(property "Manufacturer" "UNI-ROYAL" (at 96.52 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF330JT5E" (at 96.52 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
 (property "LCSC" "C23140" (at 96.52 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -8829,6 +9294,16 @@
 )
 ))
 (property "Description" "Resistor" (at 114.3 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "Manufacturer" "UNI-ROYAL" (at 114.3 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF330JT5E" (at 114.3 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
@@ -8883,6 +9358,16 @@
 (size 1.27 1.27)
 )
 ))
+(property "Manufacturer" "UNI-ROYAL" (at 132.08 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF330JT5E" (at 132.08 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
 (property "LCSC" "C23140" (at 132.08 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -8929,6 +9414,16 @@
 )
 ))
 (property "Description" "Resistor" (at 149.86 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "Manufacturer" "UNI-ROYAL" (at 149.86 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF330JT5E" (at 149.86 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
@@ -8983,6 +9478,16 @@
 (size 1.27 1.27)
 )
 ))
+(property "Manufacturer" "UNI-ROYAL" (at 167.64 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF330JT5E" (at 167.64 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
 (property "LCSC" "C23140" (at 167.64 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -9029,6 +9534,16 @@
 )
 ))
 (property "Description" "Resistor" (at 185.42 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "Manufacturer" "UNI-ROYAL" (at 185.42 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF330JT5E" (at 185.42 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
@@ -9083,6 +9598,16 @@
 (size 1.27 1.27)
 )
 ))
+(property "Manufacturer" "UNI-ROYAL" (at 203.2 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF330JT5E" (at 203.2 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
 (property "LCSC" "C23140" (at 203.2 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -9129,6 +9654,16 @@
 )
 ))
 (property "Description" "Resistor" (at 220.98 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "Manufacturer" "UNI-ROYAL" (at 220.98 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF330JT5E" (at 220.98 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
@@ -9183,6 +9718,16 @@
 (size 1.27 1.27)
 )
 ))
+(property "Manufacturer" "UNI-ROYAL" (at 238.76 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF330JT5E" (at 238.76 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
 (property "LCSC" "C23140" (at 238.76 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -9229,6 +9774,16 @@
 )
 ))
 (property "Description" "Resistor" (at 256.54 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "Manufacturer" "UNI-ROYAL" (at 256.54 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF330JT5E" (at 256.54 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
@@ -9283,6 +9838,16 @@
 (size 1.27 1.27)
 )
 ))
+(property "Manufacturer" "UNI-ROYAL" (at 274.32 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF330JT5E" (at 274.32 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
 (property "LCSC" "C23140" (at 274.32 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -9329,6 +9894,16 @@
 )
 ))
 (property "Description" "Resistor" (at 292.1 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "Manufacturer" "UNI-ROYAL" (at 292.1 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF330JT5E" (at 292.1 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
@@ -9383,6 +9958,16 @@
 (size 1.27 1.27)
 )
 ))
+(property "Manufacturer" "UNI-ROYAL" (at 309.88 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF330JT5E" (at 309.88 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
 (property "LCSC" "C23140" (at 309.88 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -9433,6 +10018,16 @@
 (size 1.27 1.27)
 )
 ))
+(property "Manufacturer" "UNI-ROYAL" (at 327.66 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF330JT5E" (at 327.66 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
 (property "LCSC" "C23140" (at 327.66 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
@@ -9479,6 +10074,16 @@
 )
 ))
 (property "Description" "Resistor" (at 345.44 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "Manufacturer" "UNI-ROYAL" (at 345.44 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(font
+(size 1.27 1.27)
+)
+))
+(property "MPN" "0603WAF330JT5E" (at 345.44 297.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
