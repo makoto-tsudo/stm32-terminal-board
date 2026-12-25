@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "provisional")(type "KiCad")(uri "${KIPRJMOD}/provisional.kicad_sym")(options "")(descr "型番が未確認の部品の仮シンボル"))
+)

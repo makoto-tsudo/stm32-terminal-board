@@ -1,0 +1,11 @@
+(version 1)
+# PCB-SPEC 7.2
+(rule "part hole land 0.25"
+  (constraint annular_width (min 0.25mm))
+  (condition "A.Type == 'Pad' && A.isPlated()"))
+(rule "part hole to track 0.35"
+  (constraint hole_clearance (min 0.35mm))
+  (condition "A.Type == 'Track' && B.Type == 'Pad'"))
+# The inner GND plane also connects every through-hole GND pin, so one spoke on an outer pour is enough
+(rule "outer pour spokes"
+  (constraint min_resolved_spokes 1))

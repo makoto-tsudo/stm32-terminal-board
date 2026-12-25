@@ -1,0 +1,12 @@
+# KiCad
+.history/
+*.kicad_prl
+*.lck
+~*
+_autosave-*
+*-backups/
+*.bak
+fp-info-cache
+
+# local tools
+.mcp.json
