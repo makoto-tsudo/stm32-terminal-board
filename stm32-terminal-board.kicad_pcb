@@ -2265,7 +2265,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "FH (Fenghua)"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -2276,7 +2276,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX7R9BB471"
+		(property "MPN" "0603B471K500NT"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -2287,7 +2287,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C107092"
+		(property "LCSC" "C1620"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -10577,7 +10577,7 @@
 				)
 			)
 		)
-		(property "Value" "B220A"
+		(property "Value" "SS34"
 			(at 0 2.6 0)
 			(layer "F.Fab")
 			(uuid "7f5126a2-22ff-45d8-ba7b-afcf2521609b")
@@ -10614,7 +10614,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C110481"
+		(property "LCSC" "C8678"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10627,7 +10627,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Diodes Incorporated"
+		(property "Manufacturer" "MDD (Microdiode Semiconductor)"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -10638,7 +10638,7 @@
 				)
 			)
 		)
-		(property "MPN" "B220A-13-F"
+		(property "MPN" "SS34"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -15552,7 +15552,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -15563,7 +15563,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX7R9BB223"
+		(property "MPN" "CL10B223KB8NNNC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -15574,7 +15574,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C106222"
+		(property "LCSC" "C21122"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -21951,7 +21951,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5148523"
+		(property "LCSC" "C2297"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -21974,7 +21974,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Würth Elektronik"
+		(property "Manufacturer" "Hubei KENTO Elec"
 			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -21985,7 +21985,7 @@
 				)
 			)
 		)
-		(property "MPN" "150080VS75000"
+		(property "MPN" "KT-0805G"
 			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -26402,7 +26402,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "FH (Fenghua)"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -26413,7 +26413,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX7R9BB103"
+		(property "MPN" "0603B103K500NT"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -26424,7 +26424,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C100042"
+		(property "LCSC" "C57112"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -27040,7 +27040,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -27051,7 +27051,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX7R9BB333"
+		(property "MPN" "CL10B333KB8NNNC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -27062,7 +27062,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C106856"
+		(property "LCSC" "C21117"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -31327,7 +31327,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5148523"
+		(property "LCSC" "C2297"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -31350,7 +31350,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Würth Elektronik"
+		(property "Manufacturer" "Hubei KENTO Elec"
 			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -31361,7 +31361,7 @@
 				)
 			)
 		)
-		(property "MPN" "150080VS75000"
+		(property "MPN" "KT-0805G"
 			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
@@ -38794,7 +38794,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "FH (Fenghua)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -38805,7 +38805,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX7R9BB103"
+		(property "MPN" "0603B103K500NT"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -38816,7 +38816,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C100042"
+		(property "LCSC" "C57112"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -43318,7 +43318,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "FH (Fenghua)"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -43329,7 +43329,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX7R9BB222"
+		(property "MPN" "0603B222K500NT"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -43340,7 +43340,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C107082"
+		(property "LCSC" "C1604"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -49331,7 +49331,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "FH (Fenghua)"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -49342,7 +49342,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX7R9BB103"
+		(property "MPN" "0603B103K500NT"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -49353,7 +49353,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C100042"
+		(property "LCSC" "C57112"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)

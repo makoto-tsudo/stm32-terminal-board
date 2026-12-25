@@ -10048,7 +10048,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "FH (Fenghua)"
 			(at 332.74 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -10059,7 +10059,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX7R9BB471"
+		(property "MPN" "0603B471K500NT"
 			(at 332.74 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -10070,7 +10070,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C107092"
+		(property "LCSC" "C1620"
 			(at 332.74 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -10162,7 +10162,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "FH (Fenghua)"
 			(at 347.98 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -10173,7 +10173,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX7R9BB103"
+		(property "MPN" "0603B103K500NT"
 			(at 347.98 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -10184,7 +10184,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C100042"
+		(property "LCSC" "C57112"
 			(at 347.98 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -10276,7 +10276,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "FH (Fenghua)"
 			(at 363.22 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -10287,7 +10287,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX7R9BB103"
+		(property "MPN" "0603B103K500NT"
 			(at 363.22 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -10298,7 +10298,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C100042"
+		(property "LCSC" "C57112"
 			(at 363.22 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -10390,7 +10390,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "FH (Fenghua)"
 			(at 378.46 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -10401,7 +10401,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX7R9BB103"
+		(property "MPN" "0603B103K500NT"
 			(at 378.46 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -10412,7 +10412,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C100042"
+		(property "LCSC" "C57112"
 			(at 378.46 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -10618,7 +10618,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 408.94 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -10629,7 +10629,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX7R9BB223"
+		(property "MPN" "CL10B223KB8NNNC"
 			(at 408.94 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -10640,7 +10640,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C106222"
+		(property "LCSC" "C21122"
 			(at 408.94 203.2 0)
 			(hide yes)
 			(show_name no)

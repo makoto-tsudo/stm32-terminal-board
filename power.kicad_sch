@@ -5498,17 +5498,17 @@
 (size 1.27 1.27)
 )
 ))
-(property "Manufacturer" "YAGEO" (at 358.14 86.36 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(property "Manufacturer" "FH (Fenghua)" (at 358.14 86.36 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
 ))
-(property "MPN" "CC0603KRX7R9BB222" (at 358.14 86.36 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(property "MPN" "0603B222K500NT" (at 358.14 86.36 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
 ))
-(property "LCSC" "C107082" (at 358.14 86.36 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(property "LCSC" "C1604" (at 358.14 86.36 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
@@ -5596,7 +5596,7 @@
 (size 1.27 1.27)
 )
 ))
-(property "Value" "B220A" (at 411.48 90.17 0) (show_name no) (do_not_autoplace no) (effects
+(property "Value" "SS34" (at 411.48 90.17 0) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
@@ -5616,17 +5616,17 @@
 (size 1.27 1.27)
 )
 ))
-(property "LCSC" "C110481" (at 411.48 86.36 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(property "LCSC" "C8678" (at 411.48 86.36 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
 ))
-(property "Manufacturer" "Diodes Incorporated" (at 411.48 86.36 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(property "Manufacturer" "MDD (Microdiode Semiconductor)" (at 411.48 86.36 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
 ))
-(property "MPN" "B220A-13-F" (at 411.48 86.36 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(property "MPN" "SS34" (at 411.48 86.36 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
@@ -6152,17 +6152,17 @@
 (size 1.27 1.27)
 )
 ))
-(property "Manufacturer" "YAGEO" (at 185.42 162.56 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(property "Manufacturer" "Samsung Electro-Mechanics" (at 185.42 162.56 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
 ))
-(property "MPN" "CC0603KRX7R9BB333" (at 185.42 162.56 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(property "MPN" "CL10B333KB8NNNC" (at 185.42 162.56 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
 ))
-(property "LCSC" "C106856" (at 185.42 162.56 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(property "LCSC" "C21117" (at 185.42 162.56 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
@@ -6945,17 +6945,17 @@
 (size 1.27 1.27)
 )
 ))
-(property "LCSC" "C5148523" (at 462.28 162.56 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(property "LCSC" "C2297" (at 462.28 162.56 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
 ))
-(property "Manufacturer" "Würth Elektronik" (at 462.28 162.56 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(property "Manufacturer" "Hubei KENTO Elec" (at 462.28 162.56 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
 ))
-(property "MPN" "150080VS75000" (at 462.28 162.56 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(property "MPN" "KT-0805G" (at 462.28 162.56 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
@@ -7559,17 +7559,17 @@
 (size 1.27 1.27)
 )
 ))
-(property "LCSC" "C5148523" (at 259.08 238.76 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(property "LCSC" "C2297" (at 259.08 238.76 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
 ))
-(property "Manufacturer" "Würth Elektronik" (at 259.08 238.76 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(property "Manufacturer" "Hubei KENTO Elec" (at 259.08 238.76 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
 ))
-(property "MPN" "150080VS75000" (at 259.08 238.76 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(property "MPN" "KT-0805G" (at 259.08 238.76 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
