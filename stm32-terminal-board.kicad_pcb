@@ -29548,7 +29548,7 @@
 				)
 			)
 		)
-		(property "Value" "USB-C USB4105-GF-A"
+		(property "Value" "USB-C USB4105-GF-A-060"
 			(at 0 5 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -29586,7 +29586,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C3020560"
+		(property "LCSC" "C3025063"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -29610,7 +29610,7 @@
 				)
 			)
 		)
-		(property "MPN" "USB4105-GF-A"
+		(property "MPN" "USB4105-GF-A-060"
 			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)

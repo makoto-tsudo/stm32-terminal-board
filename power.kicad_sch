@@ -4644,7 +4644,7 @@
 (size 1.27 1.27)
 )
 ))
-(property "Value" "USB-C USB4105-GF-A" (at 48.26 66.04 0) (show_name no) (do_not_autoplace no) (effects
+(property "Value" "USB-C USB4105-GF-A-060" (at 48.26 66.04 0) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
@@ -4664,7 +4664,7 @@
 (size 1.27 1.27)
 )
 ))
-(property "LCSC" "C3020560" (at 48.26 86.36 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(property "LCSC" "C3025063" (at 48.26 86.36 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
@@ -4674,7 +4674,7 @@
 (size 1.27 1.27)
 )
 ))
-(property "MPN" "USB4105-GF-A" (at 48.26 86.36 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
+(property "MPN" "USB4105-GF-A-060" (at 48.26 86.36 0) (hide yes) (show_name no) (do_not_autoplace no) (effects
 (font
 (size 1.27 1.27)
 )
